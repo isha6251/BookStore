@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Readers.com</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="head-line">Grab Bestselling Books upto 50% off!</div>
+    <div class="container">
+      <div class="search-container">
+        <div class="dark-mode">
+          <input type="checkbox" class="checkbox" id="checkbox" />
+          <label for="checkbox" class="checkbox-label">
+            <i class="fas fa-moon"></i>
+            <i class="fas fa-sun"></i>
+            <span class="ball"></span>
+          </label>
+        </div>
+        <div class="container2">
+          <input class="search-input" type="text" placeholder="Search..." />
+          <button class="search-btn" type="submit" onclick="search()">
+            <i class="ri-search-line"></i>
+          </button>
+        </div>
+        <div class="login-page">
+          <a href="login.html">
+            <img
+              src="https://png.pngtree.com/png-vector/20191110/ourmid/pngtree-avatar-icon-profile-icon-member-login-vector-isolated-png-image_1978396.jpg"
+            />My Account</a
+          >
+        </div>
+
+        <div class="shoppingBasket">
+          <i class="ri-shopping-cart-2-fill"></i>
+          <span class="quantity">0</span>
+        </div>
+      </div>
+      <div class="slider">
+        <button class="btn prev">
+          <i class="ri-arrow-left-wide-line"></i>
+        </button>
+        <button class="btn next">
+          <i class="ri-arrow-right-wide-line"></i>
+        </button>
+        <div class="slider-inner">
+          <div class="carousel-item">
+            <img
+              class="slider-img"
+              src="https://www.bookswagon.com/bannerimages/35_inr.jpg?v=3.9"
+              alt="Navratri"
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              class="slider-img"
+              src="https://www.bookswagon.com/bannerimages/81_inr.jpg?v=3.6"
+              alt="Manga"
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              class="slider-img"
+              src="https://www.bookswagon.com/bannerimages/85_inr.jpg?v=3.6"
+              alt="Adventure"
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              class="slider-img"
+              src="https://www.bookswagon.com/bannerimages/79_inr.jpg?v=3.6"
+              alt="Bestseller"
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              src="https://www.bookswagon.com/bannerimages/83_inr.jpg?v=3.6"
+              alt="Kumon"
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              class="slider-img"
+              src="https://www.bookswagon.com/bannerimages/1_inr.jpg?v=1.4"
+              alt="Activity"
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              class="slider-img"
+              src="https://www.bookswagon.com/bannerimages/70_inr.jpg?v=4.4"
+              alt="Dominate"
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              class="slider-img"
+              src="https://www.bookswagon.com/bannerimages/81_inr.jpg?v=4.4"
+              alt="Anime"
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              class="slider-img"
+              src="https://www.bookswagon.com/bannerimages/85_inr.jpg?v=4.4"
+              alt="Mindset"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div class="tags">
+        <div class="tag-name">
+          <img
+            src="https://www.bookswagon.com/Images/staticimages/icon1.png"
+            alt="Best Seller"
+          />
+          <span>Best Seller</span>
+        </div>
+        <div class="tag-name">
+          <img
+            src="https://www.bookswagon.com/Images/staticimages/icon8.png"
+            alt="Award Winners"
+          />
+          <span>Award Winners</span>
+        </div>
+        <div class="tag-name">
+          <img
+            src="https://www.bookswagon.com/Images/staticimages/icon4.png"
+            alt="Box Sets"
+          />
+          <span>Box Sets</span>
+        </div>
+        <div class="tag-name">
+          <img
+            src="https://www.bookswagon.com/Images/staticimages/icon7.png"
+            alt="International Best Seller"
+          />
+          <span>International Best Seller</span>
+        </div>
+        <div class="tag-name">
+          <img
+            src="https://www.bookswagon.com/Images/staticimages/icon2.png"
+            alt="New Arrivals"
+          />
+          <span>New Arrivals</span>
+        </div>
+        <div class="tag-name">
+          <img
+            src="https://www.bookswagon.com/Images/staticimages/icon5.png"
+            alt="Fictions Books"
+          />
+          <span>Fictions Books</span>
+        </div>
+        <div class="tag-name">
+          <img
+            src="https://www.bookswagon.com/Images/staticimages/icon9.png"
+            alt="Children Books"
+          />
+          <span>Children Books</span>
+        </div>
+        <div class="tag-name">
+          <img
+            src="https://www.bookswagon.com/Images/staticimages/icon10.png"
+            alt="Comic Books"
+          />
+          <span>Comic Books</span>
+        </div>
+        <div class="tag-name">
+          <img
+            src="https://www.bookswagon.com/Images/staticimages/tarot.png"
+            alt="Tarot Cards"
+          />
+          <span>Tarot Cards</span>
+        </div>
+      </div>
+      <div class="products"></div>
+    </div>
+    <div class="cart">
+      <h3>My Shopping Cart</h3>
+      <ul class="productList"></ul>
+      <div class="checkout">
+        <div class="totalPrice"><small>Subtotal (0 items)=</small>$0</div>
+        <div class="close">Close</div>
+      </div>
+    </div>
+    <script defer src="script.js"></script>
+  </body>
+</html>
