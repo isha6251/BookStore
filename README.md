@@ -1,2 +1,2 @@
 # BookStore
-Live: thebookstore.netlify.app
+Live: https://thebookstore.netlify.app
